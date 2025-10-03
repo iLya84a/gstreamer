@@ -54,6 +54,6 @@ if webrtc_dep.found()
     install_dir : plugins_install_dir,
     override_options : [default_cppstd],
   )
-  plugins += [gstwebrtcdsp]
+# plugins += [gstwebrtcdsp]
 endif
 
